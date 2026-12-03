@@ -84,11 +84,6 @@
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/6c8e7885-d964-4611-b2d5-12b1d1e7e090"
   },
-  "4db01140-0880-434a-9b00-a5b36ff5ed88": {
-    "name": "Support on X | Like | 2026-12-01",
-    "project": "Inference",
-    "url": "https://zealy.io/cw/inference/questboard/4db01140-0880-434a-9b00-a5b36ff5ed88"
-  },
   "cad495c7-1d4c-404c-9b8c-7620814b52fd": {
     "name": "Support on X | Reply | 2026-11-14",
     "project": "Inference",
@@ -2328,6 +2323,11 @@
     "name": "Support on X | Reply | 2026-12-02",
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/12fea483-d147-40bc-b116-ddb4c01c43c6"
+  },
+  "4db01140-0880-434a-9b00-a5b36ff5ed88": {
+    "name": "Support on X | Like | 2026-12-01",
+    "project": "Inference",
+    "url": "https://zealy.io/cw/inference/questboard/4db01140-0880-434a-9b00-a5b36ff5ed88"
   },
   "79df4821-6537-4f3b-9a7f-e917d1475c73": {
     "name": "Lunar Festival Sprint Winnerrs - TOP 25 ONLY - drop your address for hardware wallet reward",
