@@ -2359,16 +2359,6 @@
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/a59e163c-fd9c-4a84-a524-bd34d55f804a"
   },
-  "06f412f3-66ae-47e8-9db9-d5776a64e660": {
-    "name": "Support on X | Reply | 2026-12-07",
-    "project": "Inference",
-    "url": "https://zealy.io/cw/inference/questboard/06f412f3-66ae-47e8-9db9-d5776a64e660"
-  },
-  "85370a3f-d448-43ea-a63d-87d8f51d3c2d": {
-    "name": "Support on X | Repost | 2026-12-07",
-    "project": "Inference",
-    "url": "https://zealy.io/cw/inference/questboard/85370a3f-d448-43ea-a63d-87d8f51d3c2d"
-  },
   "65b2987f-071c-45c4-b5aa-bab481d851f1": {
     "name": "Support on X | Reply | 2026-12-03",
     "project": "Inference",
@@ -2378,6 +2368,16 @@
     "name": "Support on X | Like | 2026-12-07",
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/fee950f4-4bca-4803-88a3-9da760c55608"
+  },
+  "85370a3f-d448-43ea-a63d-87d8f51d3c2d": {
+    "name": "Support on X | Repost | 2026-12-07",
+    "project": "Inference",
+    "url": "https://zealy.io/cw/inference/questboard/85370a3f-d448-43ea-a63d-87d8f51d3c2d"
+  },
+  "06f412f3-66ae-47e8-9db9-d5776a64e660": {
+    "name": "Support on X | Reply | 2026-12-07",
+    "project": "Inference",
+    "url": "https://zealy.io/cw/inference/questboard/06f412f3-66ae-47e8-9db9-d5776a64e660"
   },
   "90c32c44-ebd2-4c26-be0d-7921c6b3024a": {
     "name": "Follow Inference labs & the team behind it! (2)",
