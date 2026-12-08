@@ -2174,20 +2174,10 @@
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/965ebd6a-9342-4377-8d51-4990ea6951ee"
   },
-  "d7243b59-d4dd-4935-a858-2b0e15fd8c8b": {
-    "name": "Support on X | Like | 2026-12-08",
-    "project": "Inference",
-    "url": "https://zealy.io/cw/inference/questboard/d7243b59-d4dd-4935-a858-2b0e15fd8c8b"
-  },
   "f2285e7c-5c0c-4c7d-b32e-50605d2757c9": {
     "name": "Support on X | Like | 2026-11-25",
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/f2285e7c-5c0c-4c7d-b32e-50605d2757c9"
-  },
-  "bbfd7cb3-628d-45b7-a705-8cd8095ad883": {
-    "name": "Support on X | Like | 2026-12-09",
-    "project": "Inference",
-    "url": "https://zealy.io/cw/inference/questboard/bbfd7cb3-628d-45b7-a705-8cd8095ad883"
   },
   "e1287551-a0c0-4b41-b24d-1cd18042d3db": {
     "name": "Support on X | Repost | 2026-11-25",
@@ -2239,6 +2229,11 @@
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/c0cd1f98-846d-42a7-9d9a-f27cc33e1281"
   },
+  "d7243b59-d4dd-4935-a858-2b0e15fd8c8b": {
+    "name": "Support on X | Like | 2026-12-08",
+    "project": "Inference",
+    "url": "https://zealy.io/cw/inference/questboard/d7243b59-d4dd-4935-a858-2b0e15fd8c8b"
+  },
   "35a2d44b-b62f-4853-abb4-8826b6178027": {
     "name": "Support on X | Repost | 2026-11-27",
     "project": "Inference",
@@ -2278,6 +2273,11 @@
     "name": "Support on X | Reply | 2026-11-28",
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/26f489b5-5618-4888-b7cd-05951fe6fafe"
+  },
+  "bbfd7cb3-628d-45b7-a705-8cd8095ad883": {
+    "name": "Support on X | Like | 2026-12-09",
+    "project": "Inference",
+    "url": "https://zealy.io/cw/inference/questboard/bbfd7cb3-628d-45b7-a705-8cd8095ad883"
   },
   "274dd750-72b1-42f2-8777-13f73758fb72": {
     "name": "Enterprise Vision AI: Black-Box Failures vs. Sertn Proofs 💼",
