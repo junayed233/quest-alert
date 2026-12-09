@@ -2339,6 +2339,11 @@
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/d7243b59-d4dd-4935-a858-2b0e15fd8c8b"
   },
+  "1881f8a0-c66a-4e77-b75e-f0b58faa1097": {
+    "name": "Aviation Ramp & Turnaround Audit with Sertn",
+    "project": "Inference",
+    "url": "https://zealy.io/cw/inference/questboard/1881f8a0-c66a-4e77-b75e-f0b58faa1097"
+  },
   "e934caae-e249-4a59-93ba-bbf8816105c2": {
     "name": "Discord Check-In (No Retry)",
     "project": "Inference",
