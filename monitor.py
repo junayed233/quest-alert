@@ -3,12 +3,10 @@ import os
 import requests
 
 PROJECTS = [
-    {"name": "Temple Digital", "slug": "templedigitalgroup"},
     {"name": "Inference", "slug": "inference"},
-    {"name": "Exolix", "slug": "exolix"},
-    {"name": "Dustbit", "slug": "dustbit"},
     {"name": "ForeversFam", "slug": "foreversfam"},
-    {"name": "LynxCap", "slug": "lynxcap"}
+    {"name": "EverValue", "slug": "evervalue"},
+    {"name": "MEXC", "slug": "mexc"}
 ]
 
 STATE_FILE = "seen_quests.json"
