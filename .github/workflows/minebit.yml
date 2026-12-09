@@ -2,7 +2,7 @@ name: MineBit Quest Monitor
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/2 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,10 +22,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: |
-          pip install requests playwright
-          playwright install chromium
-          playwright install-deps chromium
+        run: pip install requests
 
       - name: Run MineBit monitor
         env:
