@@ -2214,16 +2214,6 @@
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/bbfd7cb3-628d-45b7-a705-8cd8095ad883"
   },
-  "dbf4dd43-1240-41ce-975e-394a6322b7d1": {
-    "name": "Support on X | Repost | 2026-12-10",
-    "project": "Inference",
-    "url": "https://zealy.io/cw/inference/questboard/dbf4dd43-1240-41ce-975e-394a6322b7d1"
-  },
-  "749744a3-142a-4279-b504-a770901d1fa6": {
-    "name": "Support on X | Reply | 2026-12-10",
-    "project": "Inference",
-    "url": "https://zealy.io/cw/inference/questboard/749744a3-142a-4279-b504-a770901d1fa6"
-  },
   "274dd750-72b1-42f2-8777-13f73758fb72": {
     "name": "Enterprise Vision AI: Black-Box Failures vs. Sertn Proofs 💼",
     "project": "Inference",
@@ -2303,6 +2293,16 @@
     "name": "Aviation Ramp & Turnaround Audit with Sertn",
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/1881f8a0-c66a-4e77-b75e-f0b58faa1097"
+  },
+  "dbf4dd43-1240-41ce-975e-394a6322b7d1": {
+    "name": "Support on X | Repost | 2026-12-10",
+    "project": "Inference",
+    "url": "https://zealy.io/cw/inference/questboard/dbf4dd43-1240-41ce-975e-394a6322b7d1"
+  },
+  "749744a3-142a-4279-b504-a770901d1fa6": {
+    "name": "Support on X | Reply | 2026-12-10",
+    "project": "Inference",
+    "url": "https://zealy.io/cw/inference/questboard/749744a3-142a-4279-b504-a770901d1fa6"
   },
   "e934caae-e249-4a59-93ba-bbf8816105c2": {
     "name": "Discord Check-In (No Retry)",
