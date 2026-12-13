@@ -6,7 +6,8 @@ PROJECTS = [
     {"name": "Inference", "slug": "inference"},
     {"name": "ForeversFam", "slug": "foreversfam"},
     {"name": "EverValue", "slug": "evervalue"},
-    {"name": "MEXC", "slug": "mexc"}
+    {"name": "MEXC", "slug": "mexc"},
+    {"name": "Oppsiwon", "slug": "oppsiwon"}
 ]
 
 STATE_FILE = "seen_quests.json"
