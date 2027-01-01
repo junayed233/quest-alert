@@ -2519,11 +2519,6 @@
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/3cdade3c-1c12-4f03-a04c-67fa9e9d8a38"
   },
-  "268bd034-1814-4c3f-ab1f-11ae48a51c69": {
-    "name": "Support on X | Reply | 2027-01-01",
-    "project": "Inference",
-    "url": "https://zealy.io/cw/inference/questboard/268bd034-1814-4c3f-ab1f-11ae48a51c69"
-  },
   "765ffcdc-f168-4235-9b18-b9b2ed83b9f6": {
     "name": "Support on X | Repost | 2026-12-13",
     "project": "Inference",
@@ -2563,6 +2558,11 @@
     "name": "Support on X | Repost | 2027-01-01",
     "project": "Inference",
     "url": "https://zealy.io/cw/inference/questboard/a994ef27-595a-4f15-8282-905d5921bd45"
+  },
+  "268bd034-1814-4c3f-ab1f-11ae48a51c69": {
+    "name": "Support on X | Reply | 2027-01-01",
+    "project": "Inference",
+    "url": "https://zealy.io/cw/inference/questboard/268bd034-1814-4c3f-ab1f-11ae48a51c69"
   },
   "ae88709a-61f2-4be5-a16c-11fd2c4fb9b2": {
     "name": "Support on X | Like | 2026-12-14",
